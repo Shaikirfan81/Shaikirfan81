@@ -9,13 +9,10 @@
   <a href="https://www.linkedin.com/in/shaik-irfan-56b8592b6/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.novypro.com/profile_projects/shaikirfan" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-NovyPro-FFBD39?style=for-the-badge" alt="NovyPro Portfolio" />
-  </a>
   <a href="mailto:irfanbatch81@gmail.com">
     <img src="https://img.shields.io/badge/Email-irfanbatch81%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://drive.google.com/file/d/1i_vqOueOaJ_BR__NfNY2hvmoIFg2gd2M/view?usp=drivesdk" target="_blank" rel="noreferrer">
+  <a href="https://1drv.ms/b/c/f5c6060b371a76e3/IQBc_weytjSfSIgVCrSXJHbdAXq_VdF9EV2q6CWQup5XKN0?e=AOh86A" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Resume-View%20CV-2EA44F?style=for-the-badge" alt="Resume" />
   </a>
 </p>
